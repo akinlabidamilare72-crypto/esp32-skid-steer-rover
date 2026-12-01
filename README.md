@@ -2,7 +2,9 @@
 
 A 4WD skid-steer rover controled by an ESP32 that runs it's own WI-FI browser so you csn drive it offline with almost no lag/latency.
 [Chassis Assembly CAD Render]<img width="817" height="482" alt="Screenshot 2026-11-14 080056" src="https://github.com/user-attachments/assets/11e89ca3-7105-486c-87ba-7a41581a7c7f" />
-
+.step files can also be found in Part Studio 1.step
+<img width="549" height="509" alt="image" src="https://github.com/user-attachments/assets/42ea08f2-8fea-4c11-a0c8-8e384fedddf2" />
+it's my first time using cad so i am not very good with details for now
 
 ## Project Overview
 * **Core Drivetrain:** 4-wheel-drive tank-style skid-steering, it uses 4x TT gearmotors and dual L298N motor drivers split by axle.
