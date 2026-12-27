@@ -51,6 +51,9 @@ it's my first time using cad so i am not very good with details for now
 ![Wiring Diagram]<img width="3000" height="1965" alt="circuit_image" src="https://github.com/user-attachments/assets/735422f3-a965-43e4-9fce-bfdbafe76946" />
 
 
+## Cad link
+https://cad.onshape.com/documents/dbc41d3056b2ff365b1ac8ce/w/8a4906df97df8b5e78650c9f/e/3fcfd59eee3ffeaaac7e7886?renderMode=0&uiState=6b3154b4665e0c0fb39ba35f
+
 
  ## Bill of Materials (BOM)
 
